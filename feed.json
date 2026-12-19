@@ -1,4 +1,11 @@
 {
+  "profile": {
+    "name": "lastromancist",
+    "handle": "@lastromancist",
+    "bio": "기록과 조각 모음",
+    "avatar": "https://lastromancist-sudo.github.io/X-Tistory-side-bar/avatar.jpg",
+    "url": "https://x.com/lastromancist"
+  },
   "items": [
     {
       "title": "첫 테스트 글입니다.",
